@@ -2,14 +2,15 @@
 
 fun main() { val scanner = Scanner(System.in)
 
-println("Digite seu nome:")
+`println("Digite seu nome:")
 val nome = scanner.nextLine()
 
 println("Olá, $nome! Digite o primeiro número:")
 val numero1 = scanner.nextDouble()
 
 println("Digite o segundo número:")
-val numero2 = scanner.nextDouble()
+val numero2 = scanner.nextDouble()`
+
 val resultado = numero1 + numero2
 
 println("A soma de $numero1 e $numero2 é igual a $resultado")
